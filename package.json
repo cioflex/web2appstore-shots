@@ -1,0 +1,15 @@
+{
+  "name": "web2appstore-shots",
+  "version": "1.0.0",
+  "description": "Export Apple App Store screenshots from a web preview URL",
+  "type": "module",
+  "scripts": {
+    "start": "node exporter.mjs",
+    "export": "node exporter.mjs",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.51.0",
+    "sharp": "^0.33.5"
+  }
+}
