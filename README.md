@@ -1,17 +1,13 @@
 # web2appstore-shots
 
-Tab-style language switch:
-[`TR Turkce`](#tr-turkce) | [`EN English`](#en-english)
+## TR Turkce
 
-<details open>
-<summary id="tr-turkce"><strong>TR Turkce</strong></summary>
-
-## Nedir
+### Nedir
 
 Herhangi bir web URL'sinden App Store screenshot seti ureten CLI aracidir.
 Platform bagimsizdir ve herhangi bir modern web uygulamasinda calisir.
 
-## Hizli Baslangic (30 sn)
+### Hizli Baslangic (30 sn)
 
 1. Kurulum:
 
@@ -40,7 +36,7 @@ node exporter.mjs --url https://example.com --count 6 --out out
 - `out/iphone_6_9_1320x2868/01.png ... 06.png`
 - `out/iphone17_6_3_1206x2622/01.png ... 06.png`
 
-## Modlar
+### Modlar
 
 - `auto` (onerilen):
 - Varsayilan selector `#export`.
@@ -49,15 +45,13 @@ node exporter.mjs --url https://example.com --count 6 --out out
 - Tam sayfayi dikey dilimlere boler.
 - `gap` ile dilimler arasi bosluk ekleyebilirsin.
 
-## Hangi sayfalarda calisir
-
-Evet.
+### Hangi Sayfalarda Calisir
 
 - URL `http/https` oldugu surece calisir.
 - Yapili kartlar icin selector ver (`--selector`).
 - Sayfa yapisi belirsizse `grid` fallback kullan.
 
-## Parametreler
+### Parametreler
 
 - `--url` zorunlu
 - `--count` varsayilan `6`
@@ -66,24 +60,23 @@ Evet.
 - `--selector` (auto icin, varsayilan `#export`)
 - `--gap` (grid icin, varsayilan `0`)
 
-## SIk Hatalar
+### Sik Hatalar
 
 - `Missing value for --out`: `--out out` seklinde deger ver.
 - `Selector matched zero elements`: selector yanlis, sayfada test et.
 - `Selector matched X elements but COUNT=Y`: selector veya count'i duzelt.
 - `spawn EPERM`: ortam/policy izni kisitli.
 
-</details>
+---
 
-<details>
-<summary id="en-english"><strong>EN English</strong></summary>
+## EN English
 
-## What It Is
+### What It Is
 
 CLI tool that exports App Store screenshot sets from any web URL.
 It is platform-agnostic and works with any modern web app.
 
-## Quick Start (30 sec)
+### Quick Start (30 sec)
 
 1. Install:
 
@@ -112,7 +105,7 @@ node exporter.mjs --url https://example.com --count 6 --out out
 - `out/iphone_6_9_1320x2868/01.png ... 06.png`
 - `out/iphone17_6_3_1206x2622/01.png ... 06.png`
 
-## Modes
+### Modes
 
 - `auto` (recommended):
 - Default selector is `#export`.
@@ -121,15 +114,13 @@ node exporter.mjs --url https://example.com --count 6 --out out
 - Splits the full page into vertical slices.
 - `gap` adds spacing between slices.
 
-## What Pages Does It Support
-
-Yes.
+### What Pages Does It Support
 
 - Works with any `http/https` page.
 - Use `--selector` when your target blocks are structured.
 - Use `grid` as a fallback when layout is unknown.
 
-## Parameters
+### Parameters
 
 - `--url` required
 - `--count` default `6`
@@ -138,11 +129,9 @@ Yes.
 - `--selector` (for auto, default `#export`)
 - `--gap` (for grid, default `0`)
 
-## Common Errors
+### Common Errors
 
 - `Missing value for --out`: pass a value like `--out out`.
 - `Selector matched zero elements`: selector is wrong, verify in DevTools.
 - `Selector matched X elements but COUNT=Y`: adjust selector or count.
 - `spawn EPERM`: environment/policy permission issue.
-
-</details>
